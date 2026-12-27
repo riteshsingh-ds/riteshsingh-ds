@@ -1,12 +1,14 @@
-<!-- ==================== CLEAN HEADER BANNER ==================== -->
+<!-- ==================== PREMIUM CUSTOM HERO BANNER ==================== -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Ritesh%20Kumar%20Singh&fontSize=48&fontAlignY=38&desc=Data%20Science%20%7C%20AI%20Engineer%20%7C%20Full-Stack%20Builder&descAlignY=60&descSize=18" width="100%" />
+  <img src="./banner.png" width="100%" alt="Ritesh Kumar Singh — Data Science & AI Engineer" />
 </div>
 
-<!-- ==================== TYPING ANIMATION (NO CUT-OFF) ==================== -->
+<br/>
+
+<!-- ==================== ANIMATED TYPING BRANDING ==================== -->
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=00F5D4&center=true&vCenter=true&width=680&lines=Founder+%40+Daily+Brain+Challenge;B.Tech+CSE+(Data+Science)+%40+TIT+Bhopal;6+Internships+(3+Done+%7C+3+Ongoing);3x+Comp+Winner+%7C+75%2B+Certificates;50%2B+Hackathons+%7C+CampusCrew+Ambassador" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=21&pause=900&color=00F5D4&center=true&vCenter=true&width=700&lines=Founder+%40+Daily+Brain+Challenge;Data+Science+%26+AI+Engineer;6+Internships+(3+Done+%7C+3+Ongoing);3x+National+Winner+%7C+KYP+Batch+Topper;50%2B+Hackathons+%7C+75%2B+Certificates" alt="Typing SVG" />
   </a>
 </p>
 
